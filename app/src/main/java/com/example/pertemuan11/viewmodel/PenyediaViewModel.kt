@@ -10,5 +10,7 @@ fun CreationExtras.aplikasiDataSiswa():AplikasiDataSiswa = (
                 as AplikasiDataSiswa
         )
 object PenyediaViewModel {
+    val Factory = viewModelFactory {
 
+    }
 }
