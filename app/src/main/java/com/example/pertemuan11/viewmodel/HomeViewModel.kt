@@ -22,5 +22,9 @@ class HomeViewModel(private val repositoryDataSiswa:
         .Loading)
         private set
 
+    init{
+        loadSiswa()
+    }
+
 
 }
