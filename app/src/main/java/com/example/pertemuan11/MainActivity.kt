@@ -19,3 +19,4 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Pertemuan11Theme {
+                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
