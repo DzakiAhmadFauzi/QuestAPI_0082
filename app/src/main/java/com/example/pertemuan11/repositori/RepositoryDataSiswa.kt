@@ -9,3 +9,8 @@ interface RepositoryDataSiswa {
         <Void>
 }
 
+class JaringanRepositoryDataSiswa(
+        private val serviceApiSiswa: ServiceApiSiswa
+):RepositoryDataSiswa{
+
+}
