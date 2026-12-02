@@ -6,5 +6,8 @@ import retrofit2.http.POST
 import com.example.pertemuan11.modeldata.DataSiswa
 
 interface ServiceApiSiswa {
+    @GET("bacaTeman.php")
+    suspend fun getSiswa(): List<DataSiswa>
+
 
 }
