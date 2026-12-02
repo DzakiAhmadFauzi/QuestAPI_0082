@@ -16,5 +16,7 @@ sealed interface StatusUiSiswa {
     object Error : StatusUiSiswa
     object Loading : StatusUiSiswa
 }
+class HomeViewModel(private val repositoryDataSiswa:
+                    RepositoryDataSiswa): ViewModel() {
 
 }
