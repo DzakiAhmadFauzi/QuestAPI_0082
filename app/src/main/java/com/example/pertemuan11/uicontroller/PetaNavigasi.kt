@@ -12,3 +12,6 @@ import androidx.navigation.compose.composable
 @Composable
 fun DataSiswaApp(navController: NavHostController =
                      rememberNavController(), modifier: Modifier) {
+    HostNavigasi(navController = navController)
+}
+
