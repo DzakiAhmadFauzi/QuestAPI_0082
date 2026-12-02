@@ -11,3 +11,14 @@ import androidx.compose.material3.Icon
 import androidx.compose.ui.res.stringResource
 import androidx.compose.material3.R
 
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SiswaTopAppBar(
+    title: String,
+    canNavigateBack: Boolean,
+    modifier: Modifier = Modifier,
+    scrollBehavior: TopAppBarScrollBehavior? = null,
+    navigateUp: () -> Unit = {}
+){
+
+}
