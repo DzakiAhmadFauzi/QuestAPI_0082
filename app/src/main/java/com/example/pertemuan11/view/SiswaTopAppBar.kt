@@ -24,6 +24,10 @@ fun SiswaTopAppBar(
         modifier = modifier,
         scrollBehavior = scrollBehavior,
         navigationIcon = {
+            if (canNavigateBack) {
+                IconButton(onClick = navigateUp) {
 
+                }
+            }
         })
 }
