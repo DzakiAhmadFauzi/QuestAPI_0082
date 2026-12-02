@@ -26,5 +26,8 @@ class HomeViewModel(private val repositoryDataSiswa:
         loadSiswa()
     }
 
+    fun loadSiswa(){
+
+    }
 
 }
