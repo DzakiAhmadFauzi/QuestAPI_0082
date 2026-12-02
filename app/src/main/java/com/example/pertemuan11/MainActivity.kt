@@ -13,3 +13,4 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.pertemuan11.ui.theme.Pertemuan11Theme
 
+class MainActivity : ComponentActivity() {
