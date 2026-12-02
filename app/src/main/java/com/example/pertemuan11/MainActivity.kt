@@ -16,3 +16,4 @@ import com.example.pertemuan11.ui.theme.Pertemuan11Theme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
