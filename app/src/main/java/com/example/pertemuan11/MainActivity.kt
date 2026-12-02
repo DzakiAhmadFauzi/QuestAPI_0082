@@ -20,3 +20,13 @@ class MainActivity : ComponentActivity() {
         setContent {
             Pertemuan11Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    DataSiswaApp(
+                        modifier = Modifier.padding(paddingValues = innerPadding)
+                    )
+                }
+            }
+        }
+    }
+}
+
+
