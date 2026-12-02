@@ -32,6 +32,8 @@ class HomeViewModel(private val repositoryDataSiswa:
             listSiswa = try {
                 StatusUiSiswa.Success(repositoryDataSiswa.getDataSiswa
                     ())
+            } catch (e:IOException){
+                StatusUiSiswa.Error
 
     }
 
