@@ -27,6 +27,8 @@ class HomeViewModel(private val repositoryDataSiswa:
     }
 
     fun loadSiswa(){
+        viewModelScope.launch {
+            listSiswa = StatusUiSiswa.Loading
 
     }
 
