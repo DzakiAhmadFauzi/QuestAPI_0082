@@ -4,3 +4,4 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
 import com.example.pertemuan11.uicontroller.route.DestinasiHome
 import androidx.navigation.compose.rememberNavController
+import com.example.pertemuan11.uicontroller.route.DestinasiEntry
