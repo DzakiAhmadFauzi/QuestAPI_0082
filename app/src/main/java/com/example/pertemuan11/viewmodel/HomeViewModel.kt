@@ -10,3 +10,6 @@ import kotlinx.coroutines.launch
 import java.io.IOException
 import android.net.http.HttpException
 
+sealed interface StatusUiSiswa {
+
+}
